@@ -1,0 +1,376 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* border: 2px solid red; */
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color:black;
+    padding: 10px 50px;
+}
+.logo{
+    width: 10%;
+    color: white;
+}
+.logo h3 span{
+    color: red;
+}
+.logo span {
+    font-size: 12px;
+    /* color: white; */
+}
+nav ul{
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    width: 32%;
+}
+nav ul li{
+    list-style: none;
+    color: white;
+}
+.first{
+    /* width: 50%; */
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aquamarine; */
+    
+}
+.second{
+    /* flex-direction: column; */
+    /* display: flex; */  
+    /* justify-content: space-between; */
+    /* margin: 50px; */
+    padding: 50px;
+    background-color:black;
+    /* font-size: 10px white; */
+}
+.second h1{
+    margin: 50px 0 ;
+    font-size: 50px;
+    font-style:initial;
+    color: white;
+}
+.second h3{
+    margin: 70px 0 ;
+    color: aliceblue;
+    font-size: 30px;
+}
+.second p{
+     font-size: 20px;
+     color: azure;
+    margin: 60px 0;
+}
+.second h4{
+    color: aliceblue;
+    font-size: 20px;
+}
+.second img{
+    width: 15%;
+    border: 2px solid white;
+    /* padding: 10px 20px ; */
+    margin: 30px 0;
+}
+.second button{
+    padding: 18px 24px;
+    font-size: 20px;
+    display: flex;
+    justify-content: start;
+}
+.image{
+    width: 50%;
+    background-color:black;
+}
+.image img{
+    width: 80%;
+    margin: 50px;
+    border: 2px solid white;
+    /* display: flex; */
+    /* justify-content: center; */
+}
+.tird{
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-between;
+}
+.tird-heder{
+    width: 33%;
+    /* background-color:white; */
+}
+.tird-heder h3{
+    margin: 40px;
+    font-size: 30px;
+    width: 100%;
+}
+.tird-heder img{
+    margin: 0 70px;
+    width: 80%;
+    /* height: 100%; */
+}
+.tird-img{
+    width: 33%;
+    /* background-color: white; */
+}
+.tird-img img{
+    width: 70%;
+    height: 80%;
+    margin: 80px 0 0 60px;
+    border-radius:  65px 0;
+
+
+}
+.tird-text{
+    width: 33%;
+    /* background-color: blueviolet; */
+}
+.tird-text h3{
+    width: 50%;
+    margin: 40px 0 20px 0;
+    font-size: 30px;
+}
+.tird-text p{
+    /* width: 50%; */
+    font-size: 22px;
+}
+.tird-text button{
+    padding: 10px;
+    border: 1px solid ;
+    font-size: 15px;
+    margin: 40px 0 0 0;
+}
+.forth{
+   
+    /* background-color: blue; */
+      background-image: url("https://img-new.cgtrader.com/items/3234429/20e6adb256/fogg-perfume-3d-model-20e6adb256.webp");
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: flex-end;
+    /* justify-content:right; */
+    }
+.forth h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    margin-left: 700px;
+    width: 100%;
+}
+.forth i{
+    color: red;
+    margin:4px  0  0 8px;
+}
+.five{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(110, 104, 96);
+}
+.five-img{
+    width: 50%;
+    /* background-color: aqua; */
+}
+.five-img img{
+    width: 80%;
+    margin: 50px;
+    border-radius: 15px 70px; 
+}
+.five-text{
+    width: 50%;
+    /* background-color: blueviolet; */
+}
+.five-text h1{
+    /* width: 80%; */
+    /* color: white; */
+    margin: 100px 0 0 0 ;
+    padding: 40px 0;
+    font-size: 50px;
+    /* background-color: black; */
+}
+.five-text p{
+    padding: 10px;
+    background-color: rgb(109, 113, 113);
+    font-size: 25px;
+    width: 90%;
+    /* border-radius: 15px; */
+}
+.six{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: column;
+}
+.six h2{
+    margin: 20px;
+    font-size: 40px;
+}
+.six button{
+    padding: 8px;
+    background-color: rgb(143, 148, 148);
+}
+.seone{
+    display: flex;
+    justify-content: space-between;
+}
+.seone-img{
+    width: 50%;
+    /* background-color: rgb(241, 237, 230); */
+}
+.seone-img img{
+    width: 80%;
+    margin: 50px;
+    border-radius: 100px;
+}
+.seone-text{
+    width: 50%;
+    /* background-color: aqua; */
+
+}
+.seone-text h1{
+    margin: 80px 0;
+    font-size: 50px;
+}
+.seone-text h3{
+    margin: 40px 0;
+    font-size: 30px ;
+}
+.seone-text p{
+    margin: 30px 0;
+    font-size: 20px;
+}
+.seone-text h4{
+ margin: 30px 0;
+ font-size: 30px;
+}
+.seone-text button{
+    margin: 20px 0;
+    padding: 20px 25px;
+    
+}
+.eath{
+    background-color:black;
+    /* width: 80%; */
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-evenly;
+}
+.eath-msg{
+    margin: 30px 0;
+    color: white; 
+}
+.eath1{
+    width: 80%;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* background-color: aqua; */
+}.eath-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.eath2,.eath3,.eath4,.eath5{
+    display: flex;
+    flex-direction: column;
+        justify-content: space-between;
+margin: 30px 0;
+    
+}
+.eath3 a,.eath2 a,.eath4 a,.eath5 a{
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    
+}
+.btn-section{
+    margin: 30px 0;
+    /* padding: 20px; */
+}
+.btn-section button{
+
+border-radius: 2px solid white;
+    padding: 5px 20px;
+}
+@media  (max-width: 767px) {
+    .tird-heder h3{
+        margin: 0;
+    }
+  nav {
+
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 15px;
+    padding: 10px 0;
+  }
+
+  .first, .tird, .five, .seone {
+    flex-direction: column;
+  }
+
+  .second, .image,
+  .tird-heder, .tird-img, .tird-text,
+  .five-img, .five-text,
+  .seone-img, .seone-text {
+    width: 100%;
+    text-align: center;
+  }
+
+  .second img,
+  .image img,
+  .tird-img img,
+  .five-img img,
+  .seone-img img {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .second button,
+  .tird-text button,
+  .seone-text button {
+    margin: 10px auto;
+    display: block;
+  }
+
+  .forth h2 {
+    margin-left: 0;
+    justify-content: center;
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .five-text h1,
+  .seone-text h1 {
+    font-size: 28px;
+    margin: 30px 0 10px 0;
+  }
+
+  .five-text p,
+  .seone-text p,
+  .tird-text p {
+    font-size: 16px;
+  }
+
+  .eath-text {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .eath2, .eath3, .eath4, .eath5 {
+    margin: 10px 0;
+  }
+
+  .btn-section button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
